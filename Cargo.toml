@@ -1,0 +1,14 @@
+[package]
+name = "data_hook"
+version = "0.1.0"
+edition = "2024"
+description = "A lightweight data collection facade"
+license = "MIT OR Apache-2.0"
+
+[lib]
+name = "data_hook"
+path = "src/lib.rs"
+
+[dependencies]
+
+[dev-dependencies]
